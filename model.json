@@ -1,0 +1,5 @@
+{
+"OpenAI_Model": "gpt-3.5-turbo",
+"Groq_Model": "llama-3.3-70b-versatile",
+"Groq_Url": "https://api.groq.com/openai/{0}/{1}"
+}
